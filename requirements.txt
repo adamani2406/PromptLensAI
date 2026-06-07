@@ -1,0 +1,4 @@
+streamlit
+requests
+
+# External runtime: install and run Ollama separately.
